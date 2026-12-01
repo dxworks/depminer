@@ -8,7 +8,7 @@ VERSION="${1:?Usage: prepare-release-voyager.sh <version>}"
 
 # Pinned tool versions bundled into the Voyager instrument.
 SYFT_VERSION="1.57.2"
-TRIVY_VERSION="0.76.2"
+TRIVY_VERSION="0.77.0"
 
 # Official sha256 checksums for the pinned versions, taken from each project's release
 # checksums file (syft_<v>_checksums.txt / trivy_<v>_checksums.txt on the GitHub release).
@@ -20,11 +20,11 @@ ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b  syft_1.57.2_li
 73c6100bc43fbcc1c99aed3428d859c6289c4076be7e296dde7e427324c15908  syft_1.57.2_darwin_amd64.tar.gz
 38afbcc03a9d9afac2d7572432fd2c435e051e03930582ea90f4710ffb515224  syft_1.57.2_darwin_arm64.tar.gz
 0a10e03ffd124c304fd7e7491262dba2e5f68eb12378b106d7525146675b2e3a  syft_1.57.2_windows_amd64.zip
-bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf  trivy_0.76.2_Linux-64bit.tar.gz
-ab9d51f86e6a5fb936f605faff6b593ac51bc378fff4d3e8b9d58358b9c367c3  trivy_0.76.2_Linux-ARM64.tar.gz
-e08bb9ea449ecf66c6bfb03cbb8697c503ff33d35fc585c9747e3eaeb7ed4c7b  trivy_0.76.2_macOS-64bit.tar.gz
-ae7ea358326960406b703c77b2ac490190797d80b306b5b50c2a27221da0a5b8  trivy_0.76.2_macOS-ARM64.tar.gz
-691f737a7e5566a673c3a74dab9160552ec32101e953b659e5c77443d16dddb6  trivy_0.76.2_windows-64bit.zip
+c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6  trivy_0.77.0_Linux-64bit.tar.gz
+fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595  trivy_0.77.0_Linux-ARM64.tar.gz
+80418b41b3371b2013a28d438f6051e0d430ba6619a71efb4bcb423b367fdfd7  trivy_0.77.0_macOS-64bit.tar.gz
+83a0ed9b360e31c07b9bdfed3dadea01136f83fbe3b7f6f57112b2aa033783c5  trivy_0.77.0_macOS-ARM64.tar.gz
+a9edb7f1fa8cc1617368dc9012a949448f37e0649f3995028bf15d0915115ceb  trivy_0.77.0_windows-64bit.zip
 "
 
 sha256() {
