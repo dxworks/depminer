@@ -34,16 +34,12 @@
   },
   "dependencies": {
     "commander": "^14.0.2",
-    "java-caller": "^4.3.2"
+    "java-caller": "^7.0.0"
   },
   "devDependencies": {
     "json": "^11.0.0",
     "rimraf": "^6.1.4",
     "sort-package-json": "^1.52.0"
-  },
-  "overrides": {
-    "tar": "^7.5.11",
-    "yauzl": "^3.2.1"
   },
   "publishConfig": {
     "access": "public",
