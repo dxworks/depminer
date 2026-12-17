@@ -7,7 +7,7 @@ VERSION="${1:?Usage: prepare-release-voyager.sh <version>}"
 . "$(cd "$(dirname "$0")" && pwd)/voyager-platforms.sh"
 
 # Pinned tool versions bundled into the Voyager instrument.
-SYFT_VERSION="1.57.2"
+SYFT_VERSION="1.58.0"
 TRIVY_VERSION="0.77.0"
 
 # Official sha256 checksums for the pinned versions, taken from each project's release
@@ -15,11 +15,11 @@ TRIVY_VERSION="0.77.0"
 # Bump these together with the versions above — a version bump without new checksums
 # fails fast with "no pinned checksum".
 CHECKSUMS="
-ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b  syft_1.57.2_linux_amd64.tar.gz
-8efe605309c98798e1ee0cffdcf8c05ca26819b4cd44c0b03650f1e963e9bdb6  syft_1.57.2_linux_arm64.tar.gz
-73c6100bc43fbcc1c99aed3428d859c6289c4076be7e296dde7e427324c15908  syft_1.57.2_darwin_amd64.tar.gz
-38afbcc03a9d9afac2d7572432fd2c435e051e03930582ea90f4710ffb515224  syft_1.57.2_darwin_arm64.tar.gz
-0a10e03ffd124c304fd7e7491262dba2e5f68eb12378b106d7525146675b2e3a  syft_1.57.2_windows_amd64.zip
+8bf6b1b9f1cd0b9eaca595f8f4b45f5d2815850a5b0f78d31fac0023772d24e8  syft_1.58.0_linux_amd64.tar.gz
+3d9c44f7ce58599d3bd81461dfec1db79d0df5590485376831b079896448b1e2  syft_1.58.0_linux_arm64.tar.gz
+2c9a9b71cc4437e3cf32a4f1ff05867cb4afc8a8f7fa93ee1dc4dcd6de632cc4  syft_1.58.0_darwin_amd64.tar.gz
+24818be31c9473ad791e80802412e0942da8a2747facb53432b0c3053a699053  syft_1.58.0_darwin_arm64.tar.gz
+ded1dc54ffa38b527ec49d075ae3725ed1b772582c0388a848cfdaebbae73d5f  syft_1.58.0_windows_amd64.zip
 c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6  trivy_0.77.0_Linux-64bit.tar.gz
 fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595  trivy_0.77.0_Linux-ARM64.tar.gz
 80418b41b3371b2013a28d438f6051e0d430ba6619a71efb4bcb423b367fdfd7  trivy_0.77.0_macOS-64bit.tar.gz
